@@ -1,3 +1,5 @@
+#acamesp618. 05/12/2025. Copia seguridad y control de versiones del nuevo repositorio clonado.
+
 <p align="center">
   <img src="doc/logo-header.svg" alt="bat - a cat clone with wings"><br>
   <a href="https://github.com/sharkdp/bat/actions?query=workflow%3ACICD"><img src="https://github.com/sharkdp/bat/workflows/CICD/badge.svg" alt="Build Status"></a>
